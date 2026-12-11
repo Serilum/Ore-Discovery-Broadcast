@@ -1,6 +1,6 @@
 package com.serilum.orediscoverybroadcast.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.orediscoverybroadcast.events.MiningEvent;
 import com.serilum.orediscoverybroadcast.util.Util;
 import net.minecraft.world.entity.Entity;

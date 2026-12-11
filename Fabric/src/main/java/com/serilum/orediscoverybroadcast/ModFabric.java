@@ -1,8 +1,8 @@
 package com.serilum.orediscoverybroadcast;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
 import com.serilum.orediscoverybroadcast.events.MiningEvent;
 import com.serilum.orediscoverybroadcast.util.Reference;
 import com.serilum.orediscoverybroadcast.util.Util;

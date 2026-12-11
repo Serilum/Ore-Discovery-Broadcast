@@ -1,6 +1,6 @@
 package com.serilum.orediscoverybroadcast.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.orediscoverybroadcast.util.Reference;
 
 import java.util.Arrays;

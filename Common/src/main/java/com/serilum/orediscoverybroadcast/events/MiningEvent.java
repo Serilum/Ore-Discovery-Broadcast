@@ -1,9 +1,9 @@
 package com.serilum.orediscoverybroadcast.events;
 
-import com.natamus.collective.fakeplayer.FakePlayer;
-import com.natamus.collective.functions.HashMapFunctions;
-import com.natamus.collective.functions.StringFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.fakeplayer.FakePlayer;
+import com.serilum.collective.functions.HashMapFunctions;
+import com.serilum.collective.functions.StringFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.orediscoverybroadcast.config.ConfigHandler;
 import com.serilum.orediscoverybroadcast.util.Util;
 import net.minecraft.core.BlockPos;

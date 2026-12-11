@@ -1,9 +1,9 @@
 package com.serilum.orediscoverybroadcast.util;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.config.DuskConfigMigration;
-import com.natamus.collective.functions.*;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfigMigration;
+import com.serilum.collective.functions.*;
+import com.serilum.collective.services.Services;
 import com.serilum.orediscoverybroadcast.config.ConfigHandler;
 import com.serilum.orediscoverybroadcast.data.Constants;
 import com.serilum.orediscoverybroadcast.data.Variables;

@@ -1,6 +1,6 @@
 package com.serilum.orediscoverybroadcast;
 
-import com.natamus.collective.config.DuskConfigCustomFile;
+import com.serilum.collective.config.DuskConfigCustomFile;
 import com.serilum.orediscoverybroadcast.config.ConfigHandler;
 import com.serilum.orediscoverybroadcast.util.Reference;
 import com.serilum.orediscoverybroadcast.util.Util;

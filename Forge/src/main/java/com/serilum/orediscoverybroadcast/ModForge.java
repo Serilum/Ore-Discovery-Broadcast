@@ -1,7 +1,7 @@
 package com.serilum.orediscoverybroadcast;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.orediscoverybroadcast.forge.config.IntegrateForgeConfig;
 import com.serilum.orediscoverybroadcast.forge.events.ForgeMiningEvent;
 import com.serilum.orediscoverybroadcast.util.Reference;
